@@ -41,7 +41,7 @@ def txone(wallet_address, txid):
     elem = _txdata().get_tx(txid)
 
     exporter = Exporter(wallet_address, localconfig, TICKER_INJ)
-    txinfo = staketaxcsv.strd.processor.process_tx(wallet_address, elem, exporter)
+    txinfo = staketaxcsv.inj.processor.process_tx(wallet_address, elem, exporter)
 
     if localconfig.debug:
         print("txinfo:")
